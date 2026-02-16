@@ -104,3 +104,4 @@ The project is structured to easily add a database later:
 ## License
 
 Proprietary. All rights reserved.
+
